@@ -18,20 +18,6 @@ Players explore iconic locations, discover historical facts, interact with anima
 
 The game combines exploration, storytelling, and educational content. Players progress through different scenes, interact with landmarks, unlock historical information, and answer quiz questions to learn more about the city of Ghent in a fun and engaging way.
 
-## Screenshots
-
-### Intro Scene
-![Intro Scene](screenshots/intro.png)
-
-### Gravensteen
-![Gravensteen](screenshots/gravensteen.png)
-
-### Quiz Scene
-![Quiz Scene](screenshots/quiz.png)
-
-### Food Scene
-![Food Scene](screenshots/food.png)
-
 ## Technologies Used
 
 - Godot Engine
