@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://5s83a7yfkieg"]
+
+[ext_resource type="Script" uid="uid://cy1mjprm6pioa" path="res://scripts/trivia.gd" id="1_4d33h"]
+[ext_resource type="Texture2D" uid="uid://dts1eyyo6inrk" path="res://assets/sprites/grassleiBG.png" id="2_28ri2"]
+
+[node name="Node2D" type="Node2D" unique_id=485846280]
+script = ExtResource("1_4d33h")
+
+[node name="GrassleiBg" type="Sprite2D" parent="." unique_id=416821378]
+position = Vector2(571, 327)
+texture = ExtResource("2_28ri2")
+
+[node name="Question" type="Label" parent="." unique_id=1552667198]
+offset_left = 184.0
+offset_top = 118.0
+offset_right = 224.0
+offset_bottom = 141.0
+
+[node name="Score" type="Label" parent="." unique_id=1013568037]
+offset_left = 879.0
+offset_top = 37.0
+offset_right = 919.0
+offset_bottom = 60.0
+
+[node name="Option1" type="Label" parent="." unique_id=379129738]
+offset_left = 256.0
+offset_top = 252.0
+offset_right = 296.0
+offset_bottom = 275.0
+
+[node name="s1" type="Label" parent="." unique_id=1760575350]
+offset_left = 150.0
+offset_top = 252.0
+offset_right = 190.0
+offset_bottom = 275.0
+
+[node name="s2" type="Label" parent="." unique_id=1548843346]
+offset_left = 1000.0
+offset_top = 252.0
+offset_right = 1040.0
+offset_bottom = 275.0
+
+[node name="s3" type="Label" parent="." unique_id=863257492]
+offset_left = 150.0
+offset_top = 446.0
+offset_right = 190.0
+offset_bottom = 469.0
+
+[node name="s4" type="Label" parent="." unique_id=364416396]
+offset_left = 1000.0
+offset_top = 446.0
+offset_right = 1040.0
+offset_bottom = 469.0
+
+[node name="Option2" type="Label" parent="." unique_id=804201972]
+offset_left = 600.0
+offset_top = 252.0
+offset_right = 640.0
+offset_bottom = 275.0
+
+[node name="Option3" type="Label" parent="." unique_id=1980648742]
+offset_left = 256.0
+offset_top = 346.0
+offset_right = 296.0
+offset_bottom = 369.0
+
+[node name="Option4" type="Label" parent="." unique_id=1119204530]
+self_modulate = Color(1, 1, 1, 0.3254902)
+offset_left = 600.0
+offset_top = 346.0
+offset_right = 640.0
+offset_bottom = 369.0
+
+[node name="Home" type="Label" parent="." unique_id=1737371329]
+self_modulate = Color(1, 1, 1, 0.3254902)
+offset_left = 485.0
+offset_top = 565.0
+offset_right = 525.0
+offset_bottom = 588.0

@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://2t1g2o6ks18r"]
+
+[ext_resource type="Script" uid="uid://b8ebllsm3krfv" path="res://scripts/gent_dragon.gd" id="1_s3g4k"]
+[ext_resource type="Texture2D" uid="uid://b8y4eqnuti7n3" path="res://assets/sprites/dragon.png" id="2_an756"]
+[ext_resource type="AudioStream" uid="uid://df7xfrohu88vf" path="res://assets/sounds/intro.mp3" id="3_an756"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u8hqx"]
+atlas = ExtResource("2_an756")
+region = Rect2(0, 0, 533, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nffri"]
+atlas = ExtResource("2_an756")
+region = Rect2(533, 0, 533, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81h7m"]
+atlas = ExtResource("2_an756")
+region = Rect2(1066, 0, 533, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_588xy"]
+atlas = ExtResource("2_an756")
+region = Rect2(0, 536, 533, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y6l5w"]
+atlas = ExtResource("2_an756")
+region = Rect2(533, 536, 533, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v34nd"]
+atlas = ExtResource("2_an756")
+region = Rect2(1066, 536, 533, 536)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w3fsy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u8hqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nffri")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81h7m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_588xy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y6l5w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v34nd")
+}],
+"loop": true,
+"name": &"flying",
+"speed": 3.0
+}]
+
+[node name="GentDragon" type="CharacterBody2D" unique_id=2061348156]
+script = ExtResource("1_s3g4k")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1833039822]
+sprite_frames = SubResource("SpriteFrames_w3fsy")
+animation = &"flying"
+autoplay = "flying"
+frame_progress = 0.63334113
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1977837043]
+stream = ExtResource("3_an756")

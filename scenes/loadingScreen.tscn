@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cilmiuwlcmv06"]
+
+[ext_resource type="Script" uid="uid://ji7nwbfan2ja" path="res://scripts/loading_screen.gd" id="1_0nm63"]
+[ext_resource type="Texture2D" uid="uid://cvnam6corbhjk" path="res://assets/sprites/GentBG2.png" id="1_yufpw"]
+
+[node name="Loading" type="Node2D" unique_id=811682983]
+script = ExtResource("1_0nm63")
+
+[node name="GentBg2" type="Sprite2D" parent="." unique_id=1336091376]
+position = Vector2(578, 326)
+scale = Vector2(1.12, 1.0609757)
+texture = ExtResource("1_yufpw")
